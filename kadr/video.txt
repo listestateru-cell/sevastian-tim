@@ -1,0 +1,15 @@
+Generate a live-action video using the attached identity portrait, approved still and motion reference. Use the full duration and aspect ratio of Video 1. Start on the composition of Image 2, with the action already in progress if the reference starts in motion.
+
+REFERENCES
+Image 1 defines only the lead person's identity. Preserve this exact face, apparent age, skin texture, proportions, eyes, nose, jawline and facial hair at every angle. Do not use the portrait background or clothes.
+Image 2 is the approved replacement frame. Match the character's body, outfit, cap, lighting and colour at the start. Its geometry must line up with the first frame of Video 1.
+Video 1 controls the performance, timing, blocking, other people, location, props, camera motion, cuts and lens behaviour. The original actor's face and eyewear must never transfer to the new lead.
+
+ACTION AND CAMERA
+Follow each gesture, change in gaze and pause at exactly the same point in time as Video 1. Match the acceleration into and out of movement, the direction of travel, contact between hands and props, and the weight of each step. Preserve the original framing and physical movement of the camera, including focus changes, motion blur and natural shake. Use only the cuts present in the reference. Do not insert an establishing shot, freeze the opening, loop a gesture or add a closing pose.
+
+CONTINUITY
+Keep the original clothing below the neck, down to the materials, fit, layers and colours in every shot. Keep the same plain black cotton baseball cap from Image 2 in every frame, fitted with its curved visor forward and no lettering. It follows the head, with a natural shadow on the forehead. The eyes remain clearly readable. No glasses, sunglasses, transparent lenses or second hat at any time. When the face turns, passes behind an object or re-enters the frame, restore exactly the same identity and cap, with correct occlusion. Light, reflections and shadows must respond to the actual movement.
+
+SOUND AND ENDING
+Match the setting with natural ambient sound and synchronize footsteps, cloth and object contacts to the picture. For a silent performance keep the lead silent. Do not invent dialogue, narration or music. End at the exact final action and composition of Video 1. No new text, subtitles, logos, face morphing, skin smoothing, clothing drift, doubled hands or additional camera moves.

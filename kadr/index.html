@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101010">
+<title>Вы в кадре · Севастьян Тим</title>
+<meta name="description" content="Как поставить себя в готовую сцену и сохранить одежду героя. Промпты для фото и видео, порядок референсов и разбор ошибок.">
+<meta property="og:title" content="Вы в кадре · Севастьян Тим">
+<meta property="og:description" content="Как повторить сцену со своим лицом. Промпты для фото и видео.">
+<meta property="og:image" content="https://listestateru-cell.github.io/sevastian-tim/assets/cover.jpg">
+<link rel="icon" href="../assets/avatar.jpg">
+<link rel="stylesheet" href="../assets/style.css">
+<script defer src="prompts.js"></script>
+<script defer src="../assets/site.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.4"/><path d="M15.5 5.5V5A2 2 0 0 0 13.5 3H5a2 2 0 0 0-2 2v8.5a2 2 0 0 0 2 2h.5"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H5V3Z M14 3v5h5 M9 12h6 M9 16h4"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-4-2 3-3a4.2 4.2 0 0 1 6 6l-3 3m-4 4-3 3a4.2 4.2 0 0 1-6-6l3-3"/></symbol>
+<symbol id="ok" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
+<header class="wrap">
+<a class="brand" href="../index.html"><img src="../assets/avatar.jpg" width="46" height="46" alt=""><span>Севастьян Тим</span></a>
+<nav aria-label="Меню"><a href="#how">Как повторить</a><a href="#films" class="mediaLink">Мои ролики</a><a href="https://t.me/mrSebai" target="_blank" rel="noopener">Telegram</a></nav>
+</header>
+<main class="wrap">
+<div class="welcome"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 2v26M2 15h26M6 6l18 18M24 6 6 24"/></svg><p>Добро пожаловать! Я Севастьян. Вот обещанный промпт и мой разбор по шагам.</p></div>
+<section id="main">
+<figure class="shot"><img src="../assets/cover.jpg" width="1122" height="1402" alt="Севастьян в чёрной кепке рядом с кинокамерой в тёплом свете прожектора. Портрет создан в ImageGen.">
+<figcaption><span class="micro">Портрет на съёмке</span><button id="photo" type="button">Промпт этого фото</button></figcaption>
+</figure>
+<div class="editor">
+<p class="eyebrow micro">Промпты для фото и видео</p>
+<h1>Вы <em>в кадре</em></h1>
+<p class="lead">Берём лицо с вашего портрета, а одежду, свет и позу из сцены. На герое остаётся кепка. Очки убираем даже при повороте головы.</p>
+<div class="tabs" role="group" aria-label="Выбор промпта">
+<button type="button" data-tab="0" aria-pressed="true">Кадр</button>
+<button type="button" data-tab="1" aria-pressed="false">Видео</button>
+<button type="button" data-tab="2" aria-pressed="false">Портрет</button>
+</div>
+<div class="promptbox">
+<p class="files" id="instruction" aria-live="polite">Сначала добавьте ваш портрет, затем кадр с героем в нужной одежде.</p>
+<div class="actions"><button id="copyBtn" class="mainBtn"><svg><use href="#copy"/></svg><span>Скопировать промпт</span></button><a id="saveBtn" download href="frame.txt" aria-label="Скачать промпт в TXT"><svg><use href="#save"/></svg>TXT</a></div>
+<p id="status" role="status"></p>
+<pre id="text" lang="en" tabindex="0">Create one photorealistic live-action film still using the two attached references. Keep the aspect ratio of Image 2.</pre>
+<button id="toggle" aria-controls="text" aria-expanded="false"><span>Весь промпт</span><svg><use href="#expand"/></svg></button>
+</div>
+<div class="extras"><button id="share"><svg><use href="#link"/></svg><span>Скопировать ссылку</span></button><a href="guide.txt" download>Весь гайд в TXT</a></div>
+<noscript>Скачать отдельно <a href="frame.txt">кадр</a>, <a href="video.txt">видео</a> или <a href="portrait.txt">портрет</a>.</noscript>
+</div>
+</section>
+<section id="how">
+<h2>Как повторить</h2>
+<div class="guide">
+<article><h3>Сначала соберите кадр</h3><p>Выберите портрет с открытым лицом. Подойдёт снимок у окна без фильтров. Сохраните первый кадр своего ролика. Если одежду героя плохо видно, обрежьте начало до подходящего момента. Если герой повёрнут вполоборота, подберите похожий ракурс для портрета.</p><p>Откройте генератор изображений, который принимает два фото. Первым загрузите портрет, за ним кадр из видео. Вставьте промпт из вкладки «Кадр».</p></article>
+<article><h3>Проверьте лицо и костюм</h3><p>Сравните линию подбородка и нос. Затем посмотрите на воротник, швы и пуговицы. Если модель перенесла на героя футболку с портрета, проверьте порядок фото.</p><p>Под козырьком должна быть мягкая тень. Когда тень полностью закрывает глаза, попробуйте портрет с более ровным светом.</p></article>
+<article><h3>Перенесите движение</h3><p>Для вкладки «Видео» нужен режим с двумя изображениями и видеореференсом. Приложите свой портрет, готовый кадр и исходный клип. Выберите длительность и пропорции исходника.</p><p>Начните с короткого фрагмента, в котором герой поворачивается. Проверьте, остаются ли на месте кепка и воротник и не возвращаются ли очки.</p></article>
+<article><h3>Чтобы повторить моё фото</h3><p>Откройте вкладку «Портрет». Здесь хватит одной фотографии. Я оставил тёплый свет сбоку и поставил камеру ближе к зрителю. Объектив ушёл из фокуса, а глаза остались резкими.</p><button type="button" class="photoLink">Открыть промпт портрета</button></article>
+</div>
+</section>
+<section id="films">
+<h2>Мои ролики</h2>
+<div class="filmList"><a href="https://www.instagram.com/reel/DhN2p7SQdAd/" target="_blank" rel="noopener"><span><svg><use href="#play"/></svg>Звёздочка</span><small>Instagram</small></a><a href="https://www.instagram.com/sevastian_tim/reels/" target="_blank" rel="noopener"><span><svg><use href="#play"/></svg>Все ролики</span><small>@sevastian_tim</small></a></div>
+</section>
+</main>
+<footer class="wrap"><span>Севастьян Тим</span><a href="https://t.me/mrSebai" target="_blank" rel="noopener">Мой Telegram</a></footer>
+</body></html>

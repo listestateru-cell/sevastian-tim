@@ -1,0 +1,13 @@
+Create one photorealistic live-action film still using the two attached references. Keep the aspect ratio of Image 2. Rebuild the shot as a single photograph without any interface, border, title or watermark.
+
+IDENTITY
+Image 1 is the sole source of the lead character's identity. Preserve this person's facial proportions, age, skin tone, natural skin texture, eye shape and colour, nose, lips, jawline, ears and any facial hair. Use the pose, gaze and expression of the lead in Image 2. Do not inherit any facial features from the actor in Image 2. Do not copy the lighting, clothes or background of Image 1.
+
+CLOTHES AND CAP
+Image 2 is the wardrobe reference. Match every visible garment below the neck, including the exact colour, fabric, layers, collar, sleeves, fit, wear and folds. Do not restyle the outfit. Replace anything on the head with one plain black cotton baseball cap, six panels, curved visor facing forwards, no lettering. Seat the cap naturally above the brows and keep both eyes visible. The visor casts a soft contact shadow that follows the key light. No sunglasses, clear glasses, frames, lenses, or glasses resting on the cap. No other headwear.
+
+SHOT
+Match the exact framing, camera height, perspective, focal length, subject position, head angle, body proportions, hand placement and depth of field in Image 2. Keep every surrounding person, prop and background element where it is. Match the direction, softness and colour of light on the new face with the rest of the scene. Retain the source grain and the contrast of the original shot.
+
+FINAL CHECK
+The face reads as the person in Image 1. The wardrobe and environment read as Image 2. One plain cap, uncovered eyes. No identity blend, pasted facial edges, double eyebrows, waxy skin, invented accessories, extra fingers, captions or added graphics.
