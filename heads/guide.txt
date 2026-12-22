@@ -9,7 +9,7 @@ https://listestateru-cell.github.io/sevastian-tim/heads/
 
 Самое сложное здесь — поймать телефон ровно в тот момент, когда камера подлетает к герою. Чтобы всё совпало, я собрал короткий 3D-черновик. Его называют превизом.
 
-Откройте ссылку в начале файла и запустите превиз. Слева движется макет сцены. Справа показан статичный образец света и цвета для генерации. Посмотрите, как близко к стеклу оказывается камера на пятой секунде.
+Запустите сравнение в начале гайда. Слева мой 3D-превиз, справа результат HappyWan. Остановите видео на седьмой секунде. Аватарка уже над экраном, а камера ещё облетает телефон.
 
 Скачайте движение Сохраните MP4 целиком. Он задаёт полёт телефона и путь камеры.
 
@@ -19,7 +19,7 @@ https://listestateru-cell.github.io/sevastian-tim/heads/
 
 Семь моментов одного дубля
 
-Это стоп-кадры 3D-превиза. Нажмите на кадр, чтобы перейти к нему в плеере. Сравнить превиз со своим роликом можно в шаге 5.
+Сверху кадры превиза, снизу те же моменты в HappyWan. Нажмите на пару, чтобы перейти к ней в плеере. В шаге 5 можно сравнить со своим роликом.
 
 Шаг 01 · Движение
 Скачайте превиз
@@ -68,13 +68,13 @@ Image 5 · Кодовое слово
 Шаг 04 · HappyWan
 Загрузите файлы по порядку
 
-В HappyWan выберите режим с референсами. Сначала прикрепите видео, затем пять изображений. Сверьте номера перед запуском. Нажмите на файл, чтобы скачать его. Для Image 4 используйте свой профиль.
+В RouterAI выберите Alibaba HappyWan и режим с референсами. Сначала прикрепите видео, затем пять изображений. Вставьте промпт целиком и сверьте номера перед запуском. Нажмите на файл, чтобы скачать его. Для Image 4 используйте свой профиль. Если работаете через API RouterAI, передайте Video 1 по прямой HTTPS-ссылке на MP4.
 
 Режим HappyWan с референсами
-Формат 9:16 · 1080p · 24 кадра/с
+Формат 9:16 · 720p · 24 кадра/с
 Длительность 15 секунд одним дублем
 Звук Включите. В промпте оставлены шум улицы и звуки трюка, без музыки и речи.
-Стоимость В исходном примере автор потратил 1 440 кредитов. В его расчёте учитывалась и длина превиза. Проверьте сумму у себя перед запуском.
+Стоимость При ставке 10,82 ₽ за секунду такой дубль стоит около 325 ₽. RouterAI учитывает 15 секунд превиза и 15 секунд результата. Перед запуском проверьте тариф.
 
 Если меняете сцену
 
@@ -101,6 +101,10 @@ Image 5 · Кодовое слово
 
 Ошибки В NEGATIVE PROMPT отдельно указаны второй телефон, камеры в ряд, застывшая поза и пропавшая кепка. Если ошибка повторяется, проверьте соответствующий исходник.
 
+Что получилось у меня
+
+В моём дубле телефон вылетел из руки примерно на четверть секунды позже. На 7,1 с видно мою аватарку, на 11,2 с читается «Напиши „КЕПКА“». Если присмотреться, часть мелкого текста на карточках изменилась.
+
 Проверка перед публикацией
 
 В 6,9–7,4 с аватар повёрнут к камере. Сравните с профилем и лицо, и три карточки за ним. Модель иногда придумывает для них новые фотографии.
@@ -113,7 +117,7 @@ Image 5 · Кодовое слово
 
 По мотивам Heads Up. Автор оригинальной постановки и промптов — Deniz Akkabak (@deniz.akkabak). Русская адаптация и новый 3D-превиз для проекта «Севастьян Тим». Лист героя, iPhone и образец улицы созданы в ImageGen.
 
-Video 1 · Превиз  motion.mp4
+Video 1 · Превиз  motion-720p.mp4
 Image 1 · Улица  milan.jpg
 Image 2 · Герой  sheet.jpg
 Image 3 · iPhone 17 Pro  iphone.jpg
@@ -144,7 +148,7 @@ LOCKS: exactly one main man, identical to Image 1, wearing the black cap, eyes u
 
 ВИДЕО ДЛЯ HAPPYWAN
 
-FORMAT: 15-second single continuous shot, vertical 9:16, 1080p, 24 fps, native sound. One unbroken take from the first frame to the last: no cuts, no fades, no speed ramps. Everything happens in real time, no slow motion.
+FORMAT: 15-second single continuous shot, vertical 9:16, 720p, 24 fps, native sound. One unbroken take from the first frame to the last: no cuts, no fades, no speed ramps. Everything happens in real time, no slow motion.
 STYLE: Photorealistic live-action film shot on a real avenue in Milan at blue hour. Real 35mm film, visible fine grain, gentle halation around headlights, tram windows, lamps and shop signs. Teal sky, cream, amber and crimson accents, exactly the grade of Image 1. Natural motion blur, true macro depth of field when the camera is close to the phone. The camera is an invisible first-person viewpoint with real mass and inertia: it flies fast and low, banks into every turn, overshoots slightly and settles, with constant fine vibration. No smooth gimbal.
 REFERENCES:
 Video 1: THE GREY PREVIZ OF THIS EXACT SHOT. It is the master for the camera path, height, speed, tilt, roll, framing and timing, for the flight of the phone, for the interface pieces and for every vehicle. Follow those second for second. Do not copy its look: everything grey is a placeholder. The yellow vehicle is the tram of Image 1. The plain cars are real everyday cars. The teal rider is the courier of Image 1. The grey blocks are the buildings of Image 1. The screen content in Video 1 is a placeholder. Take it only from Image 4 and Image 5, including the avatar, thumbnails and exact lettering. Use the geometry and timing of the interface pieces in Video 1.

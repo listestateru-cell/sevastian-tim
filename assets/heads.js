@@ -39,7 +39,7 @@
    details.forEach(d=>d.addEventListener('toggle',refresh));refresh();
    btn.addEventListener('click',()=>{const state=details.some(x=>!x.open);details.forEach(x=>x.open=state);refresh()});
  });
- let sel=2;
+ let sel=4;
  const player=$('#player'),chapter=$('#chapter');
  const strip=all('[data-moment]'),showTime=t=>t.toFixed(1).replace('.',',')+' с';
  function show(i){
@@ -52,7 +52,7 @@
  let pending;
  function choose(i){
    player.pause();show((i+7)%7);pending=words.timing[sel];
-   if(!player.readyState){player.poster=strip[sel].querySelector('img').src;player.load();return}
+   if(!player.readyState){if(frames.length)player.poster=strip[sel].querySelector('img').src;player.preload="auto";player.load();return}
    player.currentTime=pending;pending=null;
  }
  player.addEventListener('loadedmetadata',()=>{if(pending!=null){player.currentTime=pending;pending=null}});
@@ -64,7 +64,7 @@
  strip.forEach((el,i)=>el.addEventListener('click',()=>{choose(i);$('#demo').scrollIntoView({block:'center'})}));
  all('[data-shift]').forEach(btn=>btn.addEventListener('click',()=>choose(sel+Number(btn.dataset.shift))));
  const input=$('#localMovie'),note=$('#compareNote'),pairs=$('#pairs'),initial=$('#art').src;
- const frames=[];
+ const frames=[],demoUrl=player.src,demoPoster=player.poster;
  function eventOnce(v,type){return new Promise((resolve,reject)=>{
     const finish=()=>{clearTimeout(timeout);v.removeEventListener(type,done);v.removeEventListener('error',fail)};
     const done=()=>{finish();resolve()},fail=()=>{finish();reject(Error('Не удалось открыть видео. Выберите MP4 с кодеком H.264.'))};
@@ -74,7 +74,10 @@
     const file=input.files[0];if(!file)return;
     input.disabled=true;note.textContent='Читаю видео на вашем устройстве…';pairs.hidden=true;pairs.replaceChildren();
     frames.forEach(url=>URL.revokeObjectURL(url));frames.length=0;
-    $('#art').src=initial;$('#artLabel').textContent='Кадр улицы';$('#art').alt='Образец улицы в Милане';
+    player.pause();pending=null;
+    if(!$('#art').hidden){player.src=demoUrl;player.poster=demoPoster;$('#stage').classList.remove('personal');$('#art').hidden=true;}
+    $('#art').src=initial;$('#artLabel').textContent='HappyWan';$('#art').alt='Кадр из HappyWan';
+    player.setAttribute('aria-label','Сравнение 3D-превиза и ролика HappyWan');
     const v=document.createElement('video'),src=URL.createObjectURL(file);
     v.muted=true;v.playsInline=true;v.preload='auto';
     try{
@@ -92,8 +95,9 @@
           a.append(strip[i].querySelector('img').cloneNode(),shot,showTime(t));pairs.append(a);
           note.textContent='Готово кадров — '+(i+1)+' из 7';
        }
-       show(sel);pairs.hidden=false;note.textContent='Сверху превиз, снизу ваш ролик. Нажмите на пару, чтобы сохранить кадр из ролика в PNG.';
-    }catch(e){note.textContent=e.message||'Не удалось открыть файл.'}
+       $('#stage').classList.add('personal');$('#art').hidden=false;
+       player.src=$('.dlstrip a').href;player.muted=true;player.setAttribute('aria-label','Превиз для сравнения с вашим роликом');choose(sel);pairs.hidden=false;note.textContent='Сверху превиз, снизу ваш ролик. Нажмите на пару, чтобы сохранить кадр из ролика в PNG.';
+    }catch(e){frames.forEach(url=>URL.revokeObjectURL(url));frames.length=0;note.textContent=e.message||'Не удалось открыть файл.'}
     finally{v.removeAttribute('src');v.load();URL.revokeObjectURL(src);input.disabled=false;input.value=''}
  });
 })();

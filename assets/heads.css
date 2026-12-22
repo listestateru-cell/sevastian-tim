@@ -85,3 +85,10 @@
 .heads #pairs a{display:grid;gap:6px;font-size:.91rem;text-align:center;justify-content:stretch}
 .heads #pairs a img{width:100%;height:auto}.heads #compareNote:empty{display:none}.heads #compareNote{font-size:.95rem}
 @media(max-width:420px){.heads .compare{padding:14px}.heads .scrub span{font-size:.81rem}}
+
+.heads .duolabel{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;text-align:center;font:680 clamp(.72rem,1.4vw,.87rem)/1.4 TS,Arial,sans-serif;text-transform:uppercase;letter-spacing:.1em}
+.heads #artLabel{color:var(--warm)}
+.heads #stage:not(.personal) video{grid-column:1/-1;aspect-ratio:1084/960;object-fit:contain}
+.heads #stage img[hidden]{display:none}
+.heads #stage.personal{align-items:center}
+.heads .strip button span{text-align:center}
